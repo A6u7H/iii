@@ -931,4 +931,4 @@ if __name__ == "__main__":
 
     else:
 
-        batch_process9s_transformer(args.input_dir, args.output_dir, num_workers=96)
+        batch_process9s_transformer(args.input_dir, args.output_dir, num_workers=3)

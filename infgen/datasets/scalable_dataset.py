@@ -46,7 +46,7 @@ class MultiDataset(Dataset):
         self._raw_files = sorted(os.listdir(raw_dir))
 
         # load meta infos and do filter
-        json_path = '/home/dkrivenkov/program/rl_experiments/data/waymo_preprocessed/meta_infos.json'
+        json_path = '/data/waymo_preprocessed/meta_infos.json'
         label = 'training' if split == 'train' else ('validation' if split == 'val' else split)
         self.meta_infos = json.load(open(json_path, 'r', encoding='utf-8'))[label]
         self.logger.debug(f"Loaded meta infos from {json_path}")

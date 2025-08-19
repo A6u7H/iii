@@ -27,13 +27,13 @@ Dataset:
   val_batch_size: 1
   test_batch_size: 1
   shuffle: True
-  num_workers: 1
+  num_workers: 10
   pin_memory: True
   persistent_workers: True
-  train_raw_dir: '/home/dkrivenkov/program/rl_experiments/data/waymo_preprocessed/training'
-  val_raw_dir: '/home/dkrivenkov/program/rl_experiments/data/waymo_preprocessed/validation'
-  test_raw_dir: '/home/dkrivenkov/program/rl_experiments/data/waymo_preprocessed/validation'
-  val_tfrecords_splitted: /home/dkrivenkov/program/rl_experiments/data/waymo_preprocessed/training/validation_tfrecords_splitted
+  train_raw_dir: '/data/waymo_preprocessed/training'
+  val_raw_dir: '/data/waymo_preprocessed/validation'
+  test_raw_dir: '/data/waymo_preprocessed/validation'
+  val_tfrecords_splitted: /data/waymo_preprocessed/training/validation_tfrecords_splitted
   transform: WaymoTargetBuilder
   train_processed_dir:
   val_processed_dir:

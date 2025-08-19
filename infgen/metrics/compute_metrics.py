@@ -1174,8 +1174,8 @@ class LongMetric(Metric):
     def __init__(
             self,
             prefix: str='',
-            log_features_dir: str='data/waymo_processed/log_features/',
-            config_path: str='dev/metrics/metric_config.textproto',
+            log_features_dir: str='/data/waymo_preprocessed/log_features/',
+            config_path: str='./infgen/metrics/metric_config.textproto',
     ) -> None:
         super().__init__()
         self.prefix = prefix
